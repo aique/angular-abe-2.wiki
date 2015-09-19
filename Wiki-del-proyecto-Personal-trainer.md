@@ -1,0 +1,1 @@
+* [Fichero de configuración](https://github.com/aique/angular-abe-2/wiki/Fichero-de-configuraci%C3%B3n)
