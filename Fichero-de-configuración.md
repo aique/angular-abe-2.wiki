@@ -1,4 +1,4 @@
-Dentro de la carpeta app ha de crearse un fichero JavaScript de configuración siguiendo el modelo expuesto a continuación:
+Dentro de la carpeta app, a la misma altura que el fichero app.js, ha de crearse un fichero JavaScript de configuración llamado conf.js, siguiendo el modelo expuesto a continuación:
 
 *** INICIO DEL CONTENIDO DEL FICHERO ***
 
